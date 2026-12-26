@@ -81,7 +81,7 @@ cd /home/rtsfire/文档/live-sub-translator
 2. 在应用菜单写入 `~/.local/share/applications/live-sub-translator.desktop`；
 3. 在桌面写入 `live-sub-translator.desktop` 快捷方式。
 
-> 本机已经安装完毕，直接跳到「使用」即可。重装或换机器时运行上面的命令。
+> 如本机已经安装完毕，直接跳到「使用」即可。重装或换机器时运行上面的命令。
 
 ## 使用
 
