@@ -6,7 +6,7 @@
 
 ![图标](assets/icon-128.png)
 
-**当前版本：** v1.1.0　|　**界面语言：** 简体中文　|　**费用：** 完全免费，无需 API Key　|　**测试环境：** Debian 13 + KDE Plasma 6（Wayland / X11）
+**界面语言：** 简体中文　|　**费用：** 完全免费，无需 API Key　|　**测试环境：** Debian 13 + KDE Plasma 6（Wayland / X11）
 
 ---
 
