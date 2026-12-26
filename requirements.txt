@@ -1,0 +1,10 @@
+# 实时字幕翻译器运行依赖（纯 Python 包，装在项目 .venv 里）
+# 说明：界面使用系统的 GTK3 绑定（不通过 pip 安装），Debian/Ubuntu 上需要：
+#   python3-gi  python3-gi-cairo  python3-cairo  gir1.2-gtk-3.0
+# .venv 需使用 --system-site-packages 创建以复用这些系统包（install.sh 会自动处理）。
+jeepney>=0.8          # 通过 DBus 调用 XDG Desktop Portal 截图
+pillow>=10            # 图像处理 / 框选界面
+numpy>=1.26
+onnxruntime>=1.17     # 本机 CPU 推理 OCR 模型
+opencv-python-headless>=4.8
+rapidocr-onnxruntime>=1.2  # 自带 PP-OCRv3 中英文识别模型
